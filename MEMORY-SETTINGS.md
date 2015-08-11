@@ -120,4 +120,3 @@ TOMCAT_OPTS=""
 # memory, you could enter something like " -Xmx256M" here, 
 # to increase the Java heap size to 256 MB. 
 # 
-CATALINA_OPTS="" 
